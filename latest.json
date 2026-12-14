@@ -1,0 +1,10 @@
+{
+  "build" : 1429,
+  "minimumMacOS" : "13.0",
+  "notes" : "Feather Sheets 1.0 (build 1429): Data validation dropdowns, native date/time pickers, drag-and-drop priority row reordering, and lightweight native one-click self-updates.",
+  "sha256" : "3ce01381fda6912bcd37696724a1c59678fc1b9897da38748d325803bfe35f28",
+  "signature" : "VnCZjTnjX/5ESFce1q7vL/w+99/s2IlVkJD91NmY76u3sqixJkqBD72g6uNJvmTLejVW/8ZToqt9kOY29t+DDw==",
+  "sizeBytes" : 7142830,
+  "url" : "https://github.com/Abdulrhman02/feather-sheets-releases/releases/download/v1.0-1429/Feather-Sheets-Mac.zip",
+  "version" : "1.0"
+}
